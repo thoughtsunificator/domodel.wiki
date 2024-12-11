@@ -10,5 +10,5 @@
   }
 }
 ```
-- identifiers always returns a Binding instance, to access its root element use `Binding.elements` instead
+- identifiers returns the following object `{ model: Model, binding: Binding, element: Element }` , to access its root element you can also use `Binding.elements`.
 - `DocumentFragment` API (when `tagName` is omitted) removed
